@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "batch-fee-guard"
+version = "0.1.0"
+description = "Offline coaching and batch fee dues audit for Bangladesh: FIFO allocation, aging, integrity flags, EN/BN reminders."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["bangladesh", "coaching", "tuition", "fee-dues", "f-commerce"]
+
+[project.scripts]
+batch-fee-guard = "batch_fee_guard.cli:main"
+
+[tool.setuptools]
+packages = ["batch_fee_guard"]
